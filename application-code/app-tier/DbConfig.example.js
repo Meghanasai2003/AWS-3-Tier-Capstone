@@ -1,0 +1,6 @@
+module.exports = {
+    DB_HOST: "your-rds-endpoint",
+    DB_USER: "your-database-username",
+    DB_PWD: "your-database-password",
+    DB_DATABASE: "your-database-name"
+};
